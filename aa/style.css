@@ -227,3 +227,19 @@ body {
         justify-content: center;
     }
 }
+@media (max-width: 1024px) {
+    .container {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+    .asli {
+        width: 350px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+    .other2{
+        display: flex;
+        justify-content: center;
+    }
+}
