@@ -188,6 +188,24 @@ body {
 .asli .card .next a{
     text-decoration: underline;
 }
+.asli .card1 .matn h3{
+    font-size: 18px;
+    font-weight: 800;
+}
+.asli .card1 {
+    width: 397px;
+    height: 460px;
+}
+.asli .card1 .matn3 p{
+    margin-bottom: 10px;
+    margin-top: 10px;
+    color: rgba(130, 130, 130, 1);
+    font-size: 14px;
+    font-weight: 500;
+}
+.asli .card1 .next a{
+    text-decoration: underline;
+}
 .asli {
     margin-top: 20px;
     display: flex;
@@ -196,6 +214,16 @@ body {
 @media (max-width: 1220px) {
     .container {
         max-width: 1024px;
+        margin: 0 auto;
     }
-    
+    .card1{
+        display: none;
+    }
+    .asli {
+        width: 850px;
+    }
+    .other2{
+        display: flex;
+        justify-content: center;
+    }
 }
