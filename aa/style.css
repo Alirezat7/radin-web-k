@@ -1,3 +1,245 @@
-h1{
-    color: red;
+@font-face {
+    font-family: Vazir;
+    src: url("fonts/vazir/eot/Vazir-Bold-FD.eot");
+    src:
+        url("fonts/vazir/eot/Vazir-Bold-FD.eot?#iefix") format("FontName-opentype"),
+        url("fonts/vazir/woff/Vazir-Bold-FD.woff") format("woff"),
+        url("fonts/vazir/woff2/Vazir-Bold-FD.woff2") format("woff2"),
+        url("fonts/vazir/ttf/Vazir-Bold-FD.ttf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* Medium */
+@font-face {
+    font-family: Vazir;
+    src: url("fonts/vazir/eot/Vazir-Medium-FD.eot");
+    src:
+        url("fonts/vazir/eot/Vazir-Medium-FD.eot?#iefix") format("FontName-opentype"),
+        url("fonts/vazir/woff/Vazir-Medium-FD.woff") format("woff"),
+        url("fonts/vazir/woff2/Vazir-Medium-FD.woff2") format("woff2"),
+        url("fonts/vazir/ttf/Vazir-Medium-FD.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Light */
+@font-face {
+    font-family: Vazir;
+    src: url("fonts/vazir/eot/Vazir-Light-FD.eot");
+    src:
+        url("fonts/vazir/eot/Vazir-Light-FD.eot?#iefix") format("FontName-opentype"),
+        url("fonts/vazir/woff/Vazir-Light-FD.woff") format("woff"),
+        url("fonts/vazir/woff2/Vazir-Light-FD.woff2") format("woff2"),
+        url("fonts/vazir/ttf/Vazir-Light-FD.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* Thin */
+@font-face {
+    font-family: Vazir;
+    src: url("fonts/vazir/eot/Vazir-Thin-FD.eot");
+    src:
+        url("fonts/vazir/eot/Vazir-Thin-FD.eot?#iefix") format("FontName-opentype"),
+        url("fonts/vazir/woff/Vazir-Thin-FD.woff") format("woff"),
+        url("fonts/vazir/woff2/Vazir-Thin-FD.woff2") format("woff2"),
+        url("fonts/vazir/ttf/Vazir-Thin-FD.ttf") format("truetype");
+    font-weight: 300;
+}
+ol,
+ul {
+    list-style: none outside none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+html,
+body,
+div,
+span,
+applet,
+select,
+object,
+iframe,
+button,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+font,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td {
+    border: 0 none;
+    font-size: 100%;
+    margin: 0;
+    outline: 0 none;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+body {
+    font-family: Vazir;
+    background-color: white
+}
+
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+
+.badane .content .other .matn1 p{
+    font-weight: 800 ;
+    font-size: 14px;
+    color: rgba(130, 130, 130, 1);
+}
+
+.badane .content .other .matn2 h1{
+    font-weight: 800;
+    font-size: 32px;
+}
+.badane .content .other .matn2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.badane .content .other .matn1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.asli .card .matn h3{
+    font-size: 18px;
+    font-weight: 800;
+}
+.asli .card {
+    width: 397px;
+    height: 460px;
+}
+.asli .card .matn3 p{
+    margin-bottom: 10px;
+    margin-top: 10px;
+    color: rgba(130, 130, 130, 1);
+    font-size: 14px;
+    font-weight: 500;
+}
+.asli .card .next a{
+    text-decoration: underline;
+}
+.asli .card1 .matn h3{
+    font-size: 18px;
+    font-weight: 800;
+}
+.asli .card1 {
+    width: 397px;
+    height: 460px;
+}
+.asli .card1 .matn3 p{
+    margin-bottom: 10px;
+    margin-top: 10px;
+    color: rgba(130, 130, 130, 1);
+    font-size: 14px;
+    font-weight: 500;
+}
+.asli .card1 .next a{
+    text-decoration: underline;
+}
+.asli {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+@media (max-width: 1220px) {
+    .container {
+        max-width: 1024px;
+        margin: 0 auto;
+    }
+    .card1{
+        display: none;
+    }
+    .asli {
+        width: 850px;
+    }
+    .other2{
+        display: flex;
+        justify-content: center;
+    }
+}
+@media (max-width: 1024px) {
+    .container {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+    .asli {
+        width: 350px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+    .other2{
+        display: flex;
+        justify-content: center;
+    }
 }
